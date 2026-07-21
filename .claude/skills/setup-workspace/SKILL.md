@@ -10,7 +10,7 @@ allowed-tools:
 
 # setup-workspace
 
-Do Better Workspace를 처음 clone한 사용자를 위한 초기 설정 스킬.
+이 워크스페이스를 처음 clone한 사용자를 위한 초기 설정 스킬.
 핵심 단계: **루트 확인 → 프로필 → Python 환경 → 선택 도구 → 저장 위치 확인 → 첫 Daily Note**.
 
 ## 수행 작업

@@ -19,9 +19,13 @@ Claude Code로 **내 컴퓨터의 폴더 하나를 통째로 AI의 기억**으�
 
 ## 시작하기
 
+### 0. 처음이라면 설치부터
+- 맥 → `00-system/03-guides/설치-가이드-맥.md`
+- 윈도우 → `00-system/03-guides/설치-가이드-윈도우.md`
+
 ### 1. 내려받기
 ```bash
-git clone <이 저장소 주소>
+git clone https://github.com/readygosw/my-ai-workspace
 cd my-ai-workspace
 ```
 
@@ -79,6 +83,27 @@ my-ai-workspace/
 ├── 50-resources/      # 참고 자료·첨부
 └── 90-archive/        # 끝났거나 접은 것
 ```
+
+## ⚠️ 내 워크스페이스는 비공개로
+
+**이 저장소는 모두에게 열린 공개 템플릿입니다.** 받아가서 쓰는 건 자유지만, 여기에 내 업무 내용이 쌓이기 시작하면 **내 것은 비공개로 두어야 합니다.**
+
+가장 간단한 방법은 **인터넷에 안 올리는 것** — 내 컴퓨터에만 두고 씁니다. 백업이 필요해지면 그때 비공개 저장소로 만드세요. `setup-workspace` 스킬이 세팅할 때 저장 위치를 확인하고 알려줍니다.
+
+## 스킬 — 무엇을 언제 배우나
+
+29개가 다 들어 있지만, 6주 과정에서 실제로 다루는 건 아래입니다. 나머지는 **필요해질 때** 꺼내 쓰면 됩니다.
+
+| 주차 | 배우는 것 | 스킬 |
+|---|---|---|
+| 1주 | 환경을 세팅한다 | `setup-workspace` · `daily-note` |
+| 2주 | 일을 구조화한다 | `todo` · `todos` · `daily-review` · `weekly-synthesis` |
+| 3주 | 반복 업무를 명령으로 | `idea` · `thinking-partner` (가벼운 스킬의 표본) |
+| 4주 | 스킬을 직접 만든다 | 스킬 29종 해부 · `hwpxskill`(한글 공문) |
+| 5주 | 복잡한 일도 맡긴다 | `do-better-drive`(7단계) · `decompose`·`execute`·`integrate` · 에이전트 5종 |
+| 6주 | 만들어서 내보낸다 | `dashboard-prd` · `webapp-prd` |
+
+**필요할 때 꺼내 쓰는 것** — 문서 변환(`pdf-to-md`·`md-to-pdf`·`csv-clean`·`excel-to-csv`·`transcript-organizer`) / 위키(`wiki-ingest`·`wiki-lint`) / 연동(`kakao-read`·`notion-handler`·`web-crawler-ocr`·`review-analyzer`·`ko-geo`) / 관리(`doc-updater`·`ripple`)
 
 ## 내 세계 사전
 
