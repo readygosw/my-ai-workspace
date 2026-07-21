@@ -99,17 +99,17 @@ my-plugin/
 
 ```json
 {
-  "name": "iloom-ax",
+  "name": "our-ax",
   "version": "1.0.0",
-  "description": "일룸 AX 컨설팅 업무 자동화",
+  "description": "우리 회사 업무 자동화",
   "author": {
-    "name": "일룸 DX팀",
-    "email": "dx@iloom.com"
+    "name": "우리 팀",
+    "email": "team@example.com"
   },
-  "homepage": "https://github.com/iloom/ax-plugin",
-  "repository": "https://github.com/iloom/ax-plugin",
+  "homepage": "https://github.com/example/our-plugin",
+  "repository": "https://github.com/example/our-plugin",
   "license": "MIT",
-  "keywords": ["iloom", "ax", "automation"]
+  "keywords": ["ax", "automation"]
 }
 ```
 
@@ -134,7 +134,7 @@ Plugin 설치 후 모든 커맨드에 Plugin 이름이 prefix로 붙는다.
 
 ```
 개인 스킬:        /analyze-review
-Plugin 설치 후:   /iloom-ax:analyze-review
+Plugin 설치 후:   /our-ax:analyze-review
 ```
 
 ### 하위 디렉토리 네임스페이스
@@ -467,7 +467,7 @@ Plugin을 직접 손으로 만들 필요 없다. Claude Code에게 자연어로 
 ### 기본 요청
 
 ```
-"내가 만든 VOC 분석 스킬이랑 리포트 커맨드를 iloom-ax라는 Plugin으로 만들어줘"
+"내가 만든 VOC 분석 스킬이랑 리포트 커맨드를 our-ax라는 Plugin으로 만들어줘"
 ```
 
 Claude Code가 처리하는 작업:
